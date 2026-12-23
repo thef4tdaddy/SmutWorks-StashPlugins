@@ -1,1 +1,28 @@
-[]
+- id: filemonitor
+  metadata:
+    description: Monitors the Stash library folders, and updates Stash if any changes
+      occurs in the Stash library paths.
+    source: https://github.com/thef4tdaddy/stash-filemonitor/tree/ce0e41149c6c0475e5039f1650b217c26776c507
+  name: FileMonitor
+  sha256: aa2088ac4d8cfee9ea7381651df42c620974ca55a374591a470cb49d2ec6062c
+  version: 1.1.0
+  path: packages/filemonitor-1.1.0-aa2088ac4d8cfee9.zip
+  date: '2026-12-23 20:35:21'
+- id: stash-curator
+  metadata:
+    description: "Local recommendations and Stash-box discovery \u2014 curated to\
+      \ your taste."
+    source: https://github.com/thef4tdaddy/stash-curator/tree/97d5afda1ed92d789b2fdb07ed2f829483356801
+  name: Stash Curator
+  sha256: 95ad7212ee53c5ddf85bd3a9373a889f8a72e0ed939a4644935b0bdcc6e2d2bd
+  version: 0.52.0+dev.24.97d5afd
+  path: packages/stash-curator-0.52.0+dev.24.97d5afd-95ad7212ee53c5dd.zip
+  date: '2026-12-23 20:35:21'
+- id: stashdb_reconciliation
+  metadata:
+    description: Bounded library-wide fingerprint and filename UUID reconciliation
+  name: SmutWorks StashDB Reconciliation
+  sha256: cc3255e5ccfd33400cdc6a032fca963ff75b6ba2662e596bf0e875923f970967
+  version: 0.2.0
+  path: packages/stashdb_reconciliation-0.2.0-cc3255e5ccfd3340.zip
+  date: '2026-12-23 20:35:21'
