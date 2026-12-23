@@ -13,10 +13,10 @@
     description: Lightweight event-driven Stash-to-Whisparr scene synchronization
       with optional SmutWorks Core integration
   name: SmutWorks-Whisparring
-  sha256: 763744ddddc5bb89787bbcb47bcc51fd908f7a44ef1cc8018474ac75a4c89c37
-  version: 0.1.0
-  path: packages/smutworks-whisparring-0.1.0-763744ddddc5bb89.zip
-  date: '2026-12-23 21:24:20'
+  sha256: 8297065ef02ebf1788253b9a8300313e0f3a431355395a8a7acbfe1b4b35bdeb
+  version: 0.1.1
+  path: packages/smutworks-whisparring-0.1.1-8297065ef02ebf17.zip
+  date: '2026-12-23 22:56:06'
 - id: stash-curator
   metadata:
     description: "Local recommendations and Stash-box discovery \u2014 curated to\
