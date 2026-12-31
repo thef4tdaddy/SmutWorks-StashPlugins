@@ -8,6 +8,15 @@
   version: 1.1.0
   path: packages/filemonitor-1.1.0-aa2088ac4d8cfee9.zip
   date: '2026-12-23 20:35:21'
+- id: smutworks-smuttystash
+  metadata:
+    description: Lightweight standalone Stash library browser and player, with an
+      optional discreet library disguise.
+  name: SmutWorks-SmuttyStash
+  sha256: 7433c7cdd9ecdca6dcfb0579831a733e3aebb9123b16886b7c41a94c19e9e428
+  version: 0.1.0
+  path: packages/smutworks-smuttystash-0.1.0-7433c7cdd9ecdca6.zip
+  date: '2026-12-31 17:34:53'
 - id: smutworks-whisparring
   metadata:
     description: Lightweight event-driven Stash-to-Whisparr scene synchronization
