@@ -13,10 +13,10 @@
     description: Lightweight standalone Stash library browser and player, with an
       optional discreet library disguise.
   name: SmutWorks-SmuttyStash
-  sha256: 7433c7cdd9ecdca6dcfb0579831a733e3aebb9123b16886b7c41a94c19e9e428
-  version: 0.1.0
-  path: packages/smutworks-smuttystash-0.1.0-7433c7cdd9ecdca6.zip
-  date: '2026-12-31 17:34:53'
+  sha256: 7518836445e676202c52140d92bdcafb0f91030561a526810cdc779cb042ccd8
+  version: 0.2.0
+  path: packages/smutworks-smuttystash-0.2.0-7518836445e67620.zip
+  date: '2027-01-01 21:56:48'
 - id: smutworks-whisparring
   metadata:
     description: Lightweight event-driven Stash-to-Whisparr scene synchronization
